@@ -1,9 +1,5 @@
 <h1 align="center">Hola, soy Frank 👋</h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Frank%20%7C%20Software%20%26%20Data&fontSize=40&fontColor=ffffff" alt="Banner" />
-</p>
-
 💻 *Estudiante de Ingeniería de Software y Ciencia de Datos en la UEES* · 📍 *El Salvador* 🇸🇻
 
 ## 🧠 Enfoque
