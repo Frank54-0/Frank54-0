@@ -20,7 +20,3 @@
 **Control de versiones**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## 📌 Proyectos destacados
-- **[Sistema de Gestión Hotelera](https://github.com/Frank54-0/Sistema-De-Gestion-Hotelera)**: proyecto en equipo del curso Programación II (UEES), en Java con MySQL/MariaDB.
-- **[Programación 2 – Semana 8](https://github.com/Frank54-0/Programacion2-GrupoX-Semana8)**: trabajo colaborativo con flujo de ramas y pull requests.
