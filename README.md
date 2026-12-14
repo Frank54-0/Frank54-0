@@ -7,7 +7,7 @@
 - Bots de Telegram y aplicaciones de escritorio
 - Seguridad informática y análisis de datos (en aprendizaje)
 
-## 🛠️ Stack técnico
+## 🛠️ Stack
 
 **Lenguajes**
 
