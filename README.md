@@ -24,7 +24,3 @@
 ## 📌 Proyectos destacados
 - **[Sistema de Gestión Hotelera](https://github.com/Frank54-0/Sistema-De-Gestion-Hotelera)**: proyecto en equipo del curso Programación II (UEES), en Java con MySQL/MariaDB.
 - **[Programación 2 – Semana 8](https://github.com/Frank54-0/Programacion2-GrupoX-Semana8)**: trabajo colaborativo con flujo de ramas y pull requests.
-
-## 📫 Contacto
-- 📧 Correo: [agrega tu correo profesional]
-- 🔗 LinkedIn: [agrega tu enlace]
